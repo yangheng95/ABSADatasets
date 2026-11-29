@@ -1,12 +1,7 @@
 {
-  "count": 56,
-  "uniques": 18,
+  "count": 54,
+  "uniques": 16,
   "views": [
-    {
-      "timestamp": "2026-11-21T00:00:00Z",
-      "count": 10,
-      "uniques": 5
-    },
     {
       "timestamp": "2026-11-22T00:00:00Z",
       "count": 3,
@@ -31,6 +26,11 @@
       "timestamp": "2026-11-26T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-11-27T00:00:00Z",
+      "count": 8,
+      "uniques": 3
     }
   ]
 }

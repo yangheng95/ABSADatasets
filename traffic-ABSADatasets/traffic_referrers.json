@@ -1,18 +1,13 @@
 [
   {
     "referrer": "github.com",
-    "count": 12,
-    "uniques": 8
+    "count": 11,
+    "uniques": 7
   },
   {
     "referrer": "medium.com",
     "count": 4,
     "uniques": 4
-  },
-  {
-    "referrer": "Google",
-    "count": 3,
-    "uniques": 2
   },
   {
     "referrer": "Bing",
@@ -23,5 +18,20 @@
     "referrer": "doubao.com",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "arxiv.org",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "teams.public.onecdn.static.microsoft",
+    "count": 1,
+    "uniques": 1
   }
 ]

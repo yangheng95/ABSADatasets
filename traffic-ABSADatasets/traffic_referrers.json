@@ -1,8 +1,8 @@
 [
   {
     "referrer": "github.com",
-    "count": 11,
-    "uniques": 7
+    "count": 15,
+    "uniques": 9
   },
   {
     "referrer": "medium.com",
@@ -15,14 +15,14 @@
     "uniques": 2
   },
   {
-    "referrer": "doubao.com",
+    "referrer": "Google",
     "count": 2,
     "uniques": 2
   },
   {
-    "referrer": "Google",
-    "count": 1,
-    "uniques": 1
+    "referrer": "doubao.com",
+    "count": 2,
+    "uniques": 2
   },
   {
     "referrer": "arxiv.org",

@@ -1,23 +1,13 @@
 [
   {
     "referrer": "github.com",
-    "count": 15,
+    "count": 13,
     "uniques": 9
   },
   {
-    "referrer": "medium.com",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "referrer": "Bing",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "Google",
-    "count": 2,
-    "uniques": 2
+    "count": 4,
+    "uniques": 3
   },
   {
     "referrer": "doubao.com",
@@ -25,7 +15,22 @@
     "uniques": 2
   },
   {
+    "referrer": "medium.com",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "referrer": "arxiv.org",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "chat.zalo.me",
     "count": 1,
     "uniques": 1
   },

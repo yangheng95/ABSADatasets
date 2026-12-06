@@ -15,11 +15,6 @@
     "uniques": 2
   },
   {
-    "referrer": "doubao.com",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "medium.com",
     "count": 2,
     "uniques": 2
@@ -31,6 +26,16 @@
   },
   {
     "referrer": "chat.zalo.me",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "doubao.com",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "pypi.org",
     "count": 1,
     "uniques": 1
   },

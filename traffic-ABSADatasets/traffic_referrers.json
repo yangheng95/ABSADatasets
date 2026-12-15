@@ -1,18 +1,18 @@
 [
   {
     "referrer": "Google",
-    "count": 8,
-    "uniques": 4
-  },
-  {
-    "referrer": "github.com",
     "count": 7,
-    "uniques": 5
+    "uniques": 3
   },
   {
     "referrer": "Bing",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
   },
   {
     "referrer": "medium.com",

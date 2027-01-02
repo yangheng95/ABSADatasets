@@ -15,17 +15,17 @@
     "uniques": 2
   },
   {
+    "referrer": "pypi.org",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "referrer": "facebook.com",
     "count": 1,
     "uniques": 1
   },
   {
     "referrer": "medium.com",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "referrer": "pypi.org",
     "count": 1,
     "uniques": 1
   }
